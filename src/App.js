@@ -3,41 +3,9 @@ import "./App.css";
 
 function App() {
   const [products, setProducts] = useState([
+    
     {
       id: 1,
-      name: "Laptop",
-      category: "Gadgets",
-      description: "Durable, affordable and has high specs.",
-      specification: "Intel Core i5, 8GB RAM, 256GB SSD",
-      rating: 4.8,
-      price: 12200,
-      quantity: 10,
-      image: "/products/laptop.jpg",
-    },
-    {
-      id: 2,
-      name: "AirFlex Running Shoes",
-      category: "Footwear",
-      description: "Lightweight running shoes designed for comfort and support.",
-      specification: "Material: Mesh, Color: Black/White, Size: 38–44",
-      rating: 4.2,
-      price: 2500,
-      quantity: 15,
-      image: "/products/shoes.jpeg",
-    },
-    {
-      id: 3,
-      name: "SonicBeats Wireless Headphones",
-      category: "Electronics",
-      description: "High-quality wireless headphones with deep bass and long battery life.",
-      specification: "Bluetooth 5.0, Battery: 20 hours",
-      rating: 4.7,
-      price: 520,
-      quantity: 5,
-      image: "/products/headphone.jpg",
-    },
-    {
-      id: 4,
       name: "Infinix HOT 60 Pro",
       category: "Gadgets",
       description: "Fast, affordable and has high specs.",
@@ -48,7 +16,7 @@ function App() {
       image: "/products/infinix hot 60 pro.webp",
     },
     {
-      id: 5,
+      id: 2,
       name: "Apple Iphone 15",
       category: "Gadgets",
       description: "Flagship, High End Device.",
@@ -59,7 +27,7 @@ function App() {
       image: "/products/iphone 15.AVIF",
     },
     {
-      id: 5,
+      id: 3,
       name: "Davis DA36EQ2",
       category: "Instrument",
       description: "Affordable Quality Guitar.",
